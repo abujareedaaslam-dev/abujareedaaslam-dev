@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/header.svg" alt="Abu Jareeda Aslam: GoHighLevel CRM Architect, Vibe Coder" width="880"></p>
 
+<p align="center"><a href="https://abujareedaaslam-dev.github.io"><b>Open my full portfolio: abujareedaaslam-dev.github.io</b></a></p>
+
 ## About me
 
 I design and build GoHighLevel systems for agencies and clinics: pipelines, workflows, booking and follow up that
@@ -15,6 +17,7 @@ I take the calls and build the client systems. They do the rest.
 
 | Project | Where |
 | :--- | :--- |
+| GitHub portfolio (all 22 projects) | [abujareedaaslam-dev.github.io](https://abujareedaaslam-dev.github.io) |
 | Portfolio | [abujareeda.leadxpertai.com](https://abujareeda.leadxpertai.com) |
 | LeadXpert AI | [leadxpertai.com](https://leadxpertai.com) |
 | Daily GoHighLevel notes | [abujareeda.leadxpertai.com/insights](https://abujareeda.leadxpertai.com/insights) |
