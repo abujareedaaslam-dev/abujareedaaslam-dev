@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 614" width="880" height="614" role="img" aria-label="Things I built">
+<rect width="880" height="614" rx="22" fill="#140804"/>
+<text x="24" y="44" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="800" fill="#F5D9CC" text-anchor="start" >Things I built</text>
+<rect x="24" y="56" width="36" height="4" rx="2" fill="#E14A10"/>
+<rect x="24" y="78" width="408" height="116" rx="14" fill="#1c110b" stroke="#3a1d10"/>
+<rect x="42" y="98" width="6" height="22" rx="3" fill="#E14A10"/>
+<text x="58.0" y="116" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#F5D9CC" text-anchor="start" >LeadXpert AI team</text>
+<text x="414.0" y="115" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" font-weight="600" fill="#E14A10" text-anchor="end" >Python, GitHub Actions</text>
+<text x="42.0" y="144" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >Nine AI employees that run a GoHighLevel agency&#x27;s</text>
+<text x="42.0" y="164" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >daily operations: research, outreach drafts, content, SEO.</text>
+<rect x="448" y="78" width="408" height="116" rx="14" fill="#1c110b" stroke="#3a1d10"/>
+<rect x="466" y="98" width="6" height="22" rx="3" fill="#E14A10"/>
+<text x="482.0" y="116" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#F5D9CC" text-anchor="start" >Bot Office</text>
+<text x="838.0" y="115" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" font-weight="600" fill="#E14A10" text-anchor="end" >Python, HTML</text>
+<text x="466.0" y="144" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >A live office dashboard where the AI team walks around,</text>
+<text x="466.0" y="164" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >holds a daily meeting and reports what it did.</text>
+<rect x="24" y="210" width="408" height="116" rx="14" fill="#1c110b" stroke="#3a1d10"/>
+<rect x="42" y="230" width="6" height="22" rx="3" fill="#E14A10"/>
+<text x="58.0" y="248" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#F5D9CC" text-anchor="start" >LinkedIn engine</text>
+<text x="414.0" y="247" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" font-weight="600" fill="#E14A10" text-anchor="end" >Python, LinkedIn API</text>
+<text x="42.0" y="276" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >Researches a topic, writes the post, designs a branded</text>
+<text x="42.0" y="296" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >PDF carousel, inspects it and publishes it daily.</text>
+<rect x="448" y="210" width="408" height="116" rx="14" fill="#1c110b" stroke="#3a1d10"/>
+<rect x="466" y="230" width="6" height="22" rx="3" fill="#E14A10"/>
+<text x="482.0" y="248" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#F5D9CC" text-anchor="start" >Insights SEO engine</text>
+<text x="838.0" y="247" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" font-weight="600" fill="#E14A10" text-anchor="end" >Python, Vercel</text>
+<text x="466.0" y="276" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >Finds what people search, writes one page a day and</text>
+<text x="466.0" y="296" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >publishes it to my portfolio with a sitemap.</text>
+<rect x="24" y="342" width="408" height="116" rx="14" fill="#1c110b" stroke="#3a1d10"/>
+<rect x="42" y="362" width="6" height="22" rx="3" fill="#E14A10"/>
+<text x="58.0" y="380" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#F5D9CC" text-anchor="start" >GHL Builder</text>
+<text x="414.0" y="379" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" font-weight="600" fill="#E14A10" text-anchor="end" >Python, GoHighLevel API v2</text>
+<text x="42.0" y="408" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >Brief in, build sheet out: creates tags, fields, calendars</text>
+<text x="42.0" y="428" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >and templates in a sub account, then audits it.</text>
+<rect x="448" y="342" width="408" height="116" rx="14" fill="#1c110b" stroke="#3a1d10"/>
+<rect x="466" y="362" width="6" height="22" rx="3" fill="#E14A10"/>
+<text x="482.0" y="380" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#F5D9CC" text-anchor="start" >Portfolio</text>
+<text x="838.0" y="379" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" font-weight="600" fill="#E14A10" text-anchor="end" >React, Vite, Vercel</text>
+<text x="466.0" y="408" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >abujareeda.leadxpertai.com: case studies, packages</text>
+<text x="466.0" y="428" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >and GoHighLevel service pages.</text>
+<rect x="24" y="474" width="408" height="116" rx="14" fill="#1c110b" stroke="#3a1d10"/>
+<rect x="42" y="494" width="6" height="22" rx="3" fill="#E14A10"/>
+<text x="58.0" y="512" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#F5D9CC" text-anchor="start" >leadxpertai.com</text>
+<text x="414.0" y="511" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" font-weight="600" fill="#E14A10" text-anchor="end" >HTML, CSS, Vercel</text>
+<text x="42.0" y="540" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >The company site, with the AI team&#x27;s mascots and</text>
+<text x="42.0" y="560" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >a live feed of the office floor.</text>
+<rect x="448" y="474" width="408" height="116" rx="14" fill="#1c110b" stroke="#3a1d10"/>
+<rect x="466" y="494" width="6" height="22" rx="3" fill="#E14A10"/>
+<text x="482.0" y="512" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#F5D9CC" text-anchor="start" >Clinic funnels</text>
+<text x="838.0" y="511" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" font-weight="600" fill="#E14A10" text-anchor="end" >HTML, GoHighLevel</text>
+<text x="466.0" y="540" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >Landing page and booking flow builds for dental</text>
+<text x="466.0" y="560" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >and aesthetic clinics, wired to GoHighLevel.</text>
+</svg>

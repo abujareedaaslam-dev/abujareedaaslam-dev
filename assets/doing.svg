@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 350" width="880" height="350" role="img" aria-label="What I'm doing">
+<rect width="880" height="350" rx="22" fill="#140804"/>
+<text x="24" y="44" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="800" fill="#F5D9CC" text-anchor="start" >What I&#x27;m doing</text>
+<rect x="24" y="56" width="36" height="4" rx="2" fill="#E14A10"/>
+<rect x="24" y="78" width="408" height="116" rx="14" fill="#1c110b" stroke="#3a1d10"/>
+<rect x="42" y="98" width="6" height="22" rx="3" fill="#E14A10"/>
+<text x="58.0" y="116" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#F5D9CC" text-anchor="start" >CRM Architecture</text>
+<text x="42.0" y="144" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >GoHighLevel pipelines, workflows, calendars and</text>
+<text x="42.0" y="164" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >follow up systems for agencies and clinics.</text>
+<rect x="448" y="78" width="408" height="116" rx="14" fill="#1c110b" stroke="#3a1d10"/>
+<rect x="466" y="98" width="6" height="22" rx="3" fill="#E14A10"/>
+<text x="482.0" y="116" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#F5D9CC" text-anchor="start" >Vibe Coding</text>
+<text x="466.0" y="144" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >I describe the system, AI writes the code with me,</text>
+<text x="466.0" y="164" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >and I ship it. Python, React, plain HTML.</text>
+<rect x="24" y="210" width="408" height="116" rx="14" fill="#1c110b" stroke="#3a1d10"/>
+<rect x="42" y="230" width="6" height="22" rx="3" fill="#E14A10"/>
+<text x="58.0" y="248" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#F5D9CC" text-anchor="start" >AI Employees</text>
+<text x="42.0" y="276" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >A team of AI desks that research, write, post and</text>
+<text x="42.0" y="296" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >report on a schedule, with a human in charge.</text>
+<rect x="448" y="210" width="408" height="116" rx="14" fill="#1c110b" stroke="#3a1d10"/>
+<rect x="466" y="230" width="6" height="22" rx="3" fill="#E14A10"/>
+<text x="482.0" y="248" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#F5D9CC" text-anchor="start" >API and Webhooks</text>
+<text x="466.0" y="276" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >GoHighLevel API v2, webhooks, Gmail and LinkedIn</text>
+<text x="466.0" y="296" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#b9a59a" text-anchor="start" >integrations, A2P 10DLC registration.</text>
+</svg>
