@@ -1,27 +1,75 @@
-<p align="center"><img src="assets/header.svg" alt="Abu Jareeda Aslam: GoHighLevel CRM Architect, Vibe Coder" width="880"></p>
+<h1 align="center">👋 Hi, I'm Abu Jareeda Aslam</h1>
 
-<p align="center"><a href="https://abujareedaaslam-dev.github.io"><b>Open my full portfolio: abujareedaaslam-dev.github.io</b></a></p>
+<p align="center">
+  <a href="https://abujareedaaslam-dev.github.io">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=900&color=E14A10&center=true&vCenter=true&width=720&lines=GoHighLevel+CRM+Architect;Vibe+Coder+%7C+Python+%2F+React;I+run+a+company+staffed+by+AI+employees" alt="GoHighLevel CRM Architect | Vibe Coder" />
+  </a>
+</p>
 
-## About me
+<p align="center">
+  <a href="https://abujareedaaslam-dev.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-E14A10?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/abu-jareeda-aslam-a250582a5"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://leadxpertai.com"><img src="https://img.shields.io/badge/LEADXPERT%20AI-140804?style=for-the-badge" alt="LeadXpert AI" /></a>
+  <img src="https://komarev.com/ghpvc/?username=abujareedaaslam-dev&label=PROFILE+VIEWS&color=E14A10&style=for-the-badge" alt="Profile views" />
+</p>
 
-I design and build GoHighLevel systems for agencies and clinics: pipelines, workflows, booking and follow up that
-actually get used. I am also a vibe coder. I describe the system I want, build it with AI, read what it wrote, and
-ship it. Most of what is on this page was made that way.
+---
 
-My current project is LeadXpert AI, a GoHighLevel company whose daily operations are run by a team of AI employees.
-I take the calls and build the client systems. They do the rest.
+## 🧠 About Me
 
-<p align="center"><img src="assets/doing.svg" alt="What I'm doing: CRM architecture, vibe coding, AI employees, API and webhooks" width="880"></p>
+- 🏗️ I build **GoHighLevel systems** for agencies and clinics: pipelines, workflows, booking, follow up, A2P 10DLC
+- ⚡ **Vibe coder**: I describe the system, build it with AI, read what it wrote, and ship it
+- 🤖 Running **LeadXpert AI**, a GoHighLevel company whose daily operations are run by **nine AI employees**
+- 🤝 Open to collab: **GoHighLevel API tools, AI agent teams, CRM automation**
+- 💬 Ask me about: **GoHighLevel API v2, webhooks, workflow design, AI assisted development**
+- 📍 Lahore, Pakistan
 
-<p align="center"><img src="assets/projects.svg" alt="Things I built" width="880"></p>
+---
 
-| Project | Where |
-| :--- | :--- |
-| GitHub portfolio (all 22 projects) | [abujareedaaslam-dev.github.io](https://abujareedaaslam-dev.github.io) |
-| Portfolio | [abujareeda.leadxpertai.com](https://abujareeda.leadxpertai.com) |
-| LeadXpert AI | [leadxpertai.com](https://leadxpertai.com) |
-| Daily GoHighLevel notes | [abujareeda.leadxpertai.com/insights](https://abujareeda.leadxpertai.com/insights) |
+## 🛠️ Tech Stack
 
-Most of the code lives in private repositories. Ask and I will walk you through any of it.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,vite,html,css,tailwind,nodejs&theme=dark" alt="Python, JavaScript, TypeScript, React, Next.js, Vite, HTML, CSS, Tailwind, Node.js" /><br />
+  <img src="https://skillicons.dev/icons?i=vercel,git,github,githubactions,redis,figma,vscode,bash&theme=dark" alt="Vercel, Git, GitHub, GitHub Actions, Redis, Figma, VS Code, Bash" />
+</p>
 
-**Work with me:** [abujareeda.leadxpertai.com](https://abujareeda.leadxpertai.com)
+<p align="center">
+  <img src="https://img.shields.io/badge/GoHighLevel-E14A10?style=for-the-badge" alt="GoHighLevel" />
+  <img src="https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white" alt="Zapier" />
+  <img src="https://img.shields.io/badge/Make.com-6D00CC?style=for-the-badge&logo=make&logoColor=white" alt="Make.com" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Apps%20Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white" alt="Google Apps Script" />
+</p>
+
+---
+
+## 🚀 Things I Built
+
+<p align="center"><a href="https://abujareedaaslam-dev.github.io/#portfolio"><img src="assets/projects.svg" alt="Things I built: LeadXpert AI team, Bot Office, LinkedIn engine, Insights SEO engine, GHL Builder, Portfolio, leadxpertai.com, Clinic funnels" width="880" /></a></p>
+
+| Project | What it is | Link |
+| :--- | :--- | :--- |
+| **LeadXpert AI Team** | Nine AI employees that run an agency's daily operations on GitHub Actions | [leadxpertai.com](https://leadxpertai.com/#team) |
+| **LinkedIn Content Engine** | Researches, writes, designs a PDF carousel, inspects and publishes daily | private |
+| **Insights SEO Engine** | One search focused page a day, published with its own sitemap | [insights](https://abujareeda.leadxpertai.com/insights) |
+| **GHL Builder** | Client brief in, GoHighLevel sub account built through the API, then audited | private |
+| **Lead Mailer** | Multi step email sequences for leads in a Google Sheet | [lead-mailer.vercel.app](https://lead-mailer.vercel.app) |
+| **Bulk Mailer** | Personalised bulk email from a CSV, nothing stored server side | [bulk-mailer-xi.vercel.app](https://bulk-mailer-xi.vercel.app) |
+| **LS Cars USA** | Dealership site for performance and luxury vehicles | [lscarsusa.com](https://lscarsusa.com) |
+| **Sunny FMS** | Terminal style landing page for a trading intelligence platform | [sunnyfms.art](https://sunnyfms.art) |
+| **Twisted Chapters** | Site for a creative studio for authors | [twistedchapters.art](https://twistedchapters.art) |
+| **Forever Flow Solutions** | Lead generation site for a San Diego plumbing company | [forever-flow-solutions.vercel.app](https://forever-flow-solutions.vercel.app) |
+
+<p align="center"><b><a href="https://abujareedaaslam-dev.github.io/#portfolio">See all 22 projects, with the 9 GoHighLevel systems →</a></b></p>
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abujareedaaslam-dev&bg_color=140804&color=F5D9CC&line=E14A10&point=F5D9CC&area=true&area_color=E14A10&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" width="880" />
+</p>
+
+---
+
+<p align="center"><b>Work with me:</b> <a href="https://bookwithaj.leadxpertai.com">book a call</a> · <a href="https://wa.me/923030227777">WhatsApp</a> · <a href="https://abujareeda.leadxpertai.com">abujareeda.leadxpertai.com</a></p>
