@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hi, I'm Abu Jareeda Aslam</h1>
+<h1 align="center">Hi, I'm Abu Jareeda Aslam</h1>
 
 <p align="center">
   <a href="https://abujareedaaslam-dev.github.io">
@@ -15,18 +15,18 @@
 
 ---
 
-## 🧠 About Me
+## About Me
 
-- 🏗️ I build **GoHighLevel systems** for agencies and clinics: pipelines, workflows, booking, follow up, A2P 10DLC
-- ⚡ **Vibe coder**: I describe the system, build it with AI, read what it wrote, and ship it
-- 🤖 Running **LeadXpert AI**, a GoHighLevel company whose daily operations are run by **nine AI employees**
-- 🤝 Open to collab: **GoHighLevel API tools, AI agent teams, CRM automation**
-- 💬 Ask me about: **GoHighLevel API v2, webhooks, workflow design, AI assisted development**
-- 📍 Lahore, Pakistan
+- **CRM architect:** I build GoHighLevel systems for agencies and clinics: pipelines, workflows, booking, follow up, A2P 10DLC
+- **Vibe coder**: I describe the system, build it with AI, read what it wrote, and ship it
+- **Founder:** running LeadXpert AI, a GoHighLevel company whose daily operations are run by nine AI employees
+- **Open to collaborate on:** GoHighLevel API tools, AI agent teams, CRM automation
+- **Ask me about:** GoHighLevel API v2, webhooks, workflow design, AI assisted development
+- **Based in:** Lahore, Pakistan
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,vite,html,css,tailwind,nodejs&theme=dark" alt="Python, JavaScript, TypeScript, React, Next.js, Vite, HTML, CSS, Tailwind, Node.js" /><br />
@@ -34,16 +34,20 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GoHighLevel-E14A10?style=for-the-badge" alt="GoHighLevel" />
+  <img src="https://img.shields.io/badge/GoHighLevel-0B1B33?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI%2BPHBhdGggZmlsbD0iI0ZGQkMwMCIgZD0iTTkgNmw4IDloLTV2MjdINlYxNUgxeiIvPjxwYXRoIGZpbGw9IiMxODhCRjYiIGQ9Ik0yNCAxNmw4IDloLTV2MTdoLTZWMjVoLTV6Ii8%2BPHBhdGggZmlsbD0iIzM3Q0EzNyIgZD0iTTM5IDZsOCA5aC01djI3aC02VjE1aC01eiIvPjwvc3ZnPg%3D%3D" alt="GoHighLevel" />
   <img src="https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white" alt="Zapier" />
-  <img src="https://img.shields.io/badge/Make.com-6D00CC?style=for-the-badge&logo=make&logoColor=white" alt="Make.com" />
+  <img src="https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white" alt="Make" />
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/Apps%20Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white" alt="Google Apps Script" />
+  <img src="https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white" alt="Google Apps Script" />
+  <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets" />
+  <img src="https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white" alt="Resend" />
+  <img src="https://img.shields.io/badge/Upstash-00C98D?style=for-the-badge&logo=upstash&logoColor=black" alt="Upstash" />
+  <img src="https://img.shields.io/badge/Cal.com-292929?style=for-the-badge&logo=caldotcom&logoColor=white" alt="Cal.com" />
 </p>
 
 ---
 
-## 🚀 Things I Built
+## Things I Built
 
 <p align="center"><a href="https://abujareedaaslam-dev.github.io/#portfolio"><img src="assets/projects.svg" alt="Things I built: LeadXpert AI team, Bot Office, LinkedIn engine, Insights SEO engine, GHL Builder, Portfolio, leadxpertai.com, Clinic funnels" width="880" /></a></p>
 
@@ -64,7 +68,7 @@
 
 ---
 
-## 📈 Contribution Graph
+## Contribution Graph
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=abujareedaaslam-dev&bg_color=140804&color=F5D9CC&line=E14A10&point=F5D9CC&area=true&area_color=E14A10&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" width="880" />
