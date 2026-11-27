@@ -49,42 +49,15 @@
 
 ## Certifications
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://academy.claude.com/verify/7a3079562907fd7258b7eb130c27e1de"><img src="assets/certificates/claude-code-in-action.webp" alt="Claude Code in Action badge, Claude Academy by Anthropic" width="220" /></a><br />
-      <b>Claude Code in Action</b><br />
-      <sub>Claude Academy · Anthropic · Nov 2026</sub><br />
-      <a href="https://academy.claude.com/verify/7a3079562907fd7258b7eb130c27e1de">Verify</a>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://academy.claude.com/verify/e6bbe78eb00ac017a7abfe639948b34d"><img src="assets/certificates/claude-code-101.webp" alt="Claude Code 101 badge, Claude Academy by Anthropic" width="220" /></a><br />
-      <b>Claude Code 101</b><br />
-      <sub>Claude Academy · Anthropic · Nov 2026</sub><br />
-      <a href="https://academy.claude.com/verify/e6bbe78eb00ac017a7abfe639948b34d">Verify</a>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://academy.claude.com/verify/4a1fda0f40cf8246e225ae539c127257"><img src="assets/certificates/claude-platform-101.webp" alt="Claude Platform 101 badge, Claude Academy by Anthropic" width="220" /></a><br />
-      <b>Claude Platform 101</b><br />
-      <sub>Claude Academy · Anthropic · Nov 2026</sub><br />
-      <a href="https://academy.claude.com/verify/4a1fda0f40cf8246e225ae539c127257">Verify</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://academy.claude.com/verify/57819f0d136a6845bc69e10d61661ee4"><img src="assets/certificates/introduction-to-model-context-protocol.webp" alt="Introduction to Model Context Protocol badge, Claude Academy by Anthropic" width="220" /></a><br />
-      <b>Introduction to Model Context Protocol</b><br />
-      <sub>Claude Academy · Anthropic · Nov 2026</sub><br />
-      <a href="https://academy.claude.com/verify/57819f0d136a6845bc69e10d61661ee4">Verify</a>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://academy.claude.com/verify/b99e2d4ad7510783a5bf437594427fd9"><img src="assets/certificates/introduction-to-evals.webp" alt="Introduction to Evals badge, Claude Academy by Anthropic" width="220" /></a><br />
-      <b>Introduction to Evals</b><br />
-      <sub>Claude Academy · Anthropic · Nov 2026</sub><br />
-      <a href="https://academy.claude.com/verify/b99e2d4ad7510783a5bf437594427fd9">Verify</a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://academy.claude.com/verify/57819f0d136a6845bc69e10d61661ee4"><img src="assets/certificates/introduction-to-model-context-protocol-badge.webp" alt="Introduction to Model Context Protocol badge, Claude Academy by Anthropic (click to verify)" title="Introduction to Model Context Protocol: click to verify" width="150" /></a>
+  <a href="https://academy.claude.com/verify/b99e2d4ad7510783a5bf437594427fd9"><img src="assets/certificates/introduction-to-evals-badge.webp" alt="Introduction to Evals badge, Claude Academy by Anthropic (click to verify)" title="Introduction to Evals: click to verify" width="150" /></a>
+  <a href="https://academy.claude.com/verify/7a3079562907fd7258b7eb130c27e1de"><img src="assets/certificates/claude-code-in-action-badge.webp" alt="Claude Code in Action badge, Claude Academy by Anthropic (click to verify)" title="Claude Code in Action: click to verify" width="150" /></a>
+  <a href="https://academy.claude.com/verify/e6bbe78eb00ac017a7abfe639948b34d"><img src="assets/certificates/claude-code-101-badge.webp" alt="Claude Code 101 badge, Claude Academy by Anthropic (click to verify)" title="Claude Code 101: click to verify" width="150" /></a>
+  <a href="https://academy.claude.com/verify/4a1fda0f40cf8246e225ae539c127257"><img src="assets/certificates/claude-platform-101-badge.webp" alt="Claude Platform 101 badge, Claude Academy by Anthropic (click to verify)" title="Claude Platform 101: click to verify" width="150" /></a>
+</p>
+
+<p align="center"><sub>Claude Academy · Anthropic · November 2026 · every badge links to its public verify page</sub></p>
 
 ---
 
