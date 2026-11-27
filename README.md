@@ -47,6 +47,33 @@
 
 ---
 
+## Certifications
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://academy.claude.com/verify/7a3079562907fd7258b7eb130c27e1de"><img src="assets/certificates/claude-code-in-action.webp" alt="Claude Code in Action badge, Claude Academy by Anthropic" width="220" /></a><br />
+      <b>Claude Code in Action</b><br />
+      <sub>Claude Academy · Anthropic · Nov 2026</sub><br />
+      <a href="https://academy.claude.com/verify/7a3079562907fd7258b7eb130c27e1de">Verify</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://academy.claude.com/verify/e6bbe78eb00ac017a7abfe639948b34d"><img src="assets/certificates/claude-code-101.webp" alt="Claude Code 101 badge, Claude Academy by Anthropic" width="220" /></a><br />
+      <b>Claude Code 101</b><br />
+      <sub>Claude Academy · Anthropic · Nov 2026</sub><br />
+      <a href="https://academy.claude.com/verify/e6bbe78eb00ac017a7abfe639948b34d">Verify</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://academy.claude.com/verify/4a1fda0f40cf8246e225ae539c127257"><img src="assets/certificates/claude-platform-101.webp" alt="Claude Platform 101 badge, Claude Academy by Anthropic" width="220" /></a><br />
+      <b>Claude Platform 101</b><br />
+      <sub>Claude Academy · Anthropic · Nov 2026</sub><br />
+      <a href="https://academy.claude.com/verify/4a1fda0f40cf8246e225ae539c127257">Verify</a>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Things I Built
 
 <p align="center"><a href="https://abujareedaaslam-dev.github.io/#portfolio"><img src="assets/projects.svg" alt="Things I built: LeadXpert AI team, Bot Office, LinkedIn engine, Insights SEO engine, GHL Builder, Portfolio, leadxpertai.com, Clinic funnels" width="880" /></a></p>
