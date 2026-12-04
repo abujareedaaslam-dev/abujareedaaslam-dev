@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://abujareedaaslam-dev.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=900&color=E14A10&center=true&vCenter=true&width=720&lines=GoHighLevel+CRM+Architect;Vibe+Coder+%7C+Python+%2F+React;I+run+a+company+staffed+by+AI+employees" alt="GoHighLevel CRM Architect | Vibe Coder" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=900&color=E14A10&center=true&vCenter=true&width=720&lines=HighLevel+Certified+Admin;GoHighLevel+CRM+Architect;Vibe+Coder+%7C+Python+%2F+React;I+run+a+company+staffed+by+AI+employees" alt="GoHighLevel CRM Architect | Vibe Coder" />
   </a>
 </p>
 
@@ -17,6 +17,7 @@
 
 ## About Me
 
+- **HighLevel Certified Admin:** HighLevel Admin Certification from HighLevel University, issued December 2026 ([verify](https://my-certificates.com/certificates/6b120a4e05c98f599ea1a541))
 - **CRM architect:** I build GoHighLevel systems for agencies and clinics: pipelines, workflows, booking, follow up, A2P 10DLC
 - **Vibe coder**: I describe the system, build it with AI, read what it wrote, and ship it
 - **Founder:** running LeadXpert AI, a GoHighLevel company whose daily operations are run by nine AI employees
@@ -48,6 +49,12 @@
 ---
 
 ## Certifications
+
+<p align="center">
+  <a href="https://my-certificates.com/certificates/6b120a4e05c98f599ea1a541"><img src="assets/certificates/highlevel-admin-certification-badge.png" alt="HighLevel Admin Certification, HighLevel University (click to verify)" title="HighLevel Admin Certification: click to verify" width="300" /></a>
+</p>
+
+<p align="center"><b>HighLevel Admin Certification</b><br /><sub>HighLevel University · December 2026 · Credential ID 6b120a4e05c98f599ea1a541 · <a href="https://my-certificates.com/certificates/6b120a4e05c98f599ea1a541">verify</a></sub></p>
 
 <p align="center">
   <a href="https://academy.claude.com/verify/57819f0d136a6845bc69e10d61661ee4"><img src="assets/certificates/introduction-to-model-context-protocol-badge.webp" alt="Introduction to Model Context Protocol badge, Claude Academy by Anthropic (click to verify)" title="Introduction to Model Context Protocol: click to verify" width="150" /></a>
